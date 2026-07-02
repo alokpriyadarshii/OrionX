@@ -6,6 +6,16 @@ The app is designed for local first use: run it natively on macOS/Windows/Linux 
 
 ---
 
+## Preview
+
+<img src="./images/preview-1.png" alt="Preview 1" width="100%" />
+
+<img src="./images/preview-2.png" alt="Preview 2" width="100%" />
+
+<img src="./images/preview-3.png" alt="Preview 3" width="100%" />
+
+---
+
 ## Features
 
 ### AI chat and model routing
@@ -62,16 +72,6 @@ The app is designed for local first use: run it natively on macOS/Windows/Linux 
 - Built in MCP servers for email, image generation, memory, and RAG.
 - Codex and Claude integration assets.
 - CLI wrapper scripts for calendar, contacts, cookbook, docs, gallery, logs, mail, memory, notes, personal docs, presets, research, sessions, signatures, skills, tasks, theme, and webhooks.
-
----
-
-## Preview
-
-<img src="./images/preview-1.png" alt="Preview 1" width="100%" />
-
-<img src="./images/preview-2.png" alt="Preview 2" width="100%" />
-
-<img src="./images/preview-3.png" alt="Preview 3" width="100%" />
 
 ---
 
